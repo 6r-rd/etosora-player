@@ -2871,13 +2871,6 @@
       "artist_ids": [
         "VAI14SAAkzA"
       ]
-    },
-    {
-      "song_id": "KJjNuLSBJMW",
-      "title": "告知",
-      "artist_ids": [
-        "7moC3syhBUB"
-      ]
     }
   ],
   "artists": {
@@ -8370,11 +8363,6 @@
           "song_id": "REmuQ_GTUoW",
           "time": 2950,
           "original_time": "00:49:10"
-        },
-        {
-          "song_id": "KJjNuLSBJMW",
-          "time": 4172,
-          "original_time": "01:09:32"
         }
       ]
     },
